@@ -1,0 +1,85 @@
+# ====================================
+# GITIGNORE - BRAVOS BACKEND (LARAVEL)
+# ====================================
+
+# ============ ENVIRONMENT ============
+.env
+.env.backup
+.env.production
+.env.local
+.env.*.local
+
+# ============ LARAVEL CACHE ============
+bootstrap/cache/*
+!bootstrap/cache/.gitkeep
+
+storage/*.key
+storage/framework/cache/*
+!storage/framework/cache/.gitkeep
+storage/framework/sessions/*
+!storage/framework/sessions/.gitkeep
+storage/framework/views/*
+!storage/framework/views/.gitkeep
+storage/logs/*
+!storage/logs/.gitkeep
+
+# ============ STORAGE ============
+storage/app/*
+!storage/app/.gitkeep
+!storage/app/public
+storage/app/public/*
+!storage/app/public/.gitkeep
+
+# ============ COMPOSER ============
+vendor/
+composer.lock
+
+# ============ IDE HELPER ============
+_ide_helper.php
+_ide_helper_models.php
+.phpstorm.meta.php
+
+# ============ PUBLIC BUILD FILES ============
+public/hot
+public/storage
+public/build
+public/css
+public/js
+public/mix-manifest.json
+
+# ============ TESTING ============
+coverage/
+.phpunit.result.cache
+.phpunit.cache
+phpunit.xml
+
+# ============ NODE (if using Mix) ============
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# ============ GENERAL ============
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.log
+
+# ============ DATABASES ============
+*.sqlite
+*.sqlite-journal
+*.sql
+
+# ============ SECURITY ============
+*.key
+*.pem
+*.cert
+
+# ============ KEEP ============
+!.gitignore
+!.gitkeep
+!.htaccess
+!composer.json
+!artisan
